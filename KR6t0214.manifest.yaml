@@ -1,0 +1,49 @@
+canonical_identifier: bkk:krp/KR6t0214/v1
+canonical_location: https://kanripo.org/bkk/KR6t0214/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0214_001.yaml, hash: 'sha256:2f4c22d9ce76436e43882ba12292ba798e163aed5d390bf330ea972975ada55e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0214_001.markers.yaml, hash: 'sha256:c979ec66bfd4b2cc7f95f4e410f2cf9069f3bf1122ffb2615791793b37993ea6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 5
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0214_T_001-0915a03.h.1
+    span:
+    - body
+    - 0
+    - 5
+  label: 傳屍病灸治
+  type: section
+  level: 2
+metadata:
+  title: 傳屍病灸治
+  identifiers:
+    krp: KR6t0214
+    canon: T
+    vol: '78'
+    'no': '2508'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0214.xml
+  edition:
+    short: bkk
+hash: sha256:4e130df07a1e8613723783ba2c676e7b3ee09bde3002f943e770f2aa3894fdd2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

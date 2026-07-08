@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6t0214/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 傳屍病灸治
+  hash: sha256:c360f3362d0ba84c99b1809758e3e915eee25e054ee79cc5c1bb5ba8b036f0a9
+  markers:
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6t0214_T_001-0915a03.h.1, level: 2, head_text: 傳屍病灸治}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6t0214_T_001-0915a03.h.1}
+  - {type: 'tls:div-end', offset: 5, content: '', id: KR6t0214_T_001-0915a03.h.1}
+metadata:
+  title: 傳屍病灸治
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0214.xml
+hash: sha256:068826605e8a96fbcea0f0a1ad067a842e5cb3e2231543cce4e802b77cb82c44
